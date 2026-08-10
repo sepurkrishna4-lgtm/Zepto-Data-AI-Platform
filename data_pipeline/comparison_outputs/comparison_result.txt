@@ -1,0 +1,6 @@
+SQL JOIN and pandas merge comparison
+
+SQL rows: 10
+Pandas rows: 10
+Columns compared: 8
+Outputs match: True

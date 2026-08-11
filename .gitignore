@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated ChromaDB vector store
+support_assistant/chroma_db/
